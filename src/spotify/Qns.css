@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bar{
+    background-color: #fcfafa;
+    height: 500px;
+}
+
+.bar h1 {
+    margin-left: 680px;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    display: flex;
+    padding-top: 70px;
+    font-weight: bolder;
+
+}
+.bar h2{
+    margin-left: 680px;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    
+}
+  
+.table{
+    border: #fff;
+    margin-left: 200px;
+    list-style: border;
+    align-items: center;
+    margin-top: 50px;
+    
+    
+}
+.table tr{
+    height: 80px;
+    width: 900px;
+    border-color: #fff;
+    background-color: #fff;
+    font-family:SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif ;
+    font-weight:780;
+    display: flex;
+    padding-left: 40px;
+    padding-top: 30px;
+    
+}

@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sound h1{
+    margin-top: 70px;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    font-size: 40px;
+    margin-left: 550px;
+    font-weight: 600;
+
+}
+
+.sound{
+    height: 500px;
+    background-color: #fff;
+}
+
+.card-img-top{
+    height: 142px;
+    width: 142px;
+    margin-left: 60px;
+}
+
+.card-text{
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.card{
+    margin-left: 250px;
+    border: none;
+    margin-top: 50px;
+}
+
+.text1{
+    padding-bottom: 50px;
+}
+
+
+.card-img-top1{
+    height: 142px;
+    width: 142px;
+    margin-left: 60px;
+    
+}
+
+.card-text1{
+    font-size: 20px;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 13px;
+}
+
+.card1{
+    margin-left: 525px;
+    border: none;
+    margin-top: -305px;
+}
+
+.text2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.card-img-top2{
+    height: 142px;
+    width: 142px;
+    margin-left: 60px;
+    
+}
+
+.card-text2{
+    font-size: 20px;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 13px;
+}
+
+.card2{
+    margin-left: 800px;
+    border: none;
+    margin-top: -265px;
+}
+
+.text3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-img-top3{
+    height: 142px;
+    width: 142px;
+    margin-left: 60px;
+    
+}
+
+.card-text3{
+    font-size: 20px;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 13px;
+}
+
+.card3{
+    margin-left: 1090px;
+    border: none;
+    margin-top: -265px;
+}
+
+.text4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
